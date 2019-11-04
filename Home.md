@@ -1,4 +1,4 @@
-# Best Practices Seminar wiki
+# Best Practices Seminar Schedule
 
 ## Software Best Practices
 
@@ -13,3 +13,11 @@
   * [Tarball of files needed for tutorial](https://drive.google.com/open?id=1wSg-xyVQnkO0w9KzrN--Y8zcVW-dKi5g)
 
 ## Modeling Best Practices
+
+* **Up-Coming**
+
+  * Stuff
+  * Stuff2
+
+* **Completed**
+
